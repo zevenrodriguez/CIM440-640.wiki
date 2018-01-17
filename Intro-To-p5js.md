@@ -6,14 +6,17 @@ INTRO TO P5JS
 
 COMMENTS
 
+```
 //This is a single line comment
 /*
-This 
+This
 is
 a
 multi-line
 Comment
 */
+```
+
 A comment is a method of documenting your code. This is always useful not only for you, but for others who want to learn your thought process. Comments can also be useful as a debugging tool to take out or test snippets of code without having to make making big changes.
 
 What is a function?
@@ -37,7 +40,7 @@ STRUCTURE
 setup
 
 function setup() {
-  
+
 }
 The setup function runs once at the beginning of your program.
 
@@ -48,7 +51,7 @@ draw
 The draw function is an infinite loop that runs when a user visits your page. Code that is placed in the draw will run sequentially.
 
 function draw() {
-  
+
 }
 
 
@@ -84,7 +87,7 @@ var num = 200;
 function setup() {
 
   console.log(num);
-  
+
 }
 
 function draw() {
