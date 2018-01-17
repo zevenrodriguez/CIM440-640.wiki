@@ -1,0 +1,22 @@
+## 1. Homework
+
+* Create a repository
+* Add readme.md file
+ * Include a name, a brief bio, and an image (You can upload or simply link to one)
+* Create the impossible application:
+ * Create an impossible application, this application can be useful or be self servient. The most important is to think about how a user is going to operate your application. Think about each step the user is going to take. Have fun with this! Feel free to illustrate your application on paper.
+
+ ### Example
+
+ ##### The perfect coffee cup app
+
+ This is a mobile application that depending on my mood lets me blend the perfect coffee cup. When the application opens it will first prompt you what mood your are in. The next screen will ask you a level or refinement. If you are happy, How happy are you from 1-10. Once your mood is selected. The application will prompt you where would you like your coffee brewed. Once confirmed your perfect cup of coffee will be brewed at your desired location.
+
+
+[The Perfect Joe](https://github.com/zevenrodriguez/CIM540-640/blob/master/examples/week1/theperfectjoe.md)
+
+
+## 2. Homework
+
+* Create a character or piece of art using shapes.
+* Use 5 variables to represent position, color
