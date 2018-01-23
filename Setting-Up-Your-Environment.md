@@ -11,3 +11,13 @@ The reason we use a text editor is that they allow use to write our code with no
 [Download Atom](https://atom.io/)
 
 [Intro to Atom and Github](https://vimeo.com/251367070)
+
+
+## Installing Atom plugins
+
+Go to File=>Settings=>Install
+
+In the search packages, search and install:
+
+* atom-live-server
+* atom-beautify

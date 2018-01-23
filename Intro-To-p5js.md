@@ -1,8 +1,4 @@
-DAILY INSPIRATION
-
-https://www.velardo.org/projects/
-
-INTRO TO P5JS
+# INTRO TO P5JS
 
 COMMENTS
 
@@ -19,11 +15,11 @@ Comment
 
 A comment is a method of documenting your code. This is always useful not only for you, but for others who want to learn your thought process. Comments can also be useful as a debugging tool to take out or test snippets of code without having to make making big changes.
 
-What is a function?
+## What is a function?
 
 A function is a way to group a set of instructions so you can use it throughout your program. Functions can take parameters which are options to make your code more modular.
 
-What is a library?
+## What is a library?
 
 A library is a collection of variables, functions, and objects that work together. Libraries can be composed of one or more files.
 
@@ -35,9 +31,9 @@ When you save your p5js project it will create a folder with your project. You w
 
 When working with p5js the reference is your best friend. be one with the reference!
 
-STRUCTURE
+## STRUCTURE
 
-setup
+### setup
 
 function setup() {
 
@@ -46,7 +42,7 @@ The setup function runs once at the beginning of your program.
 
 
 
-draw
+### draw
 
 The draw function is an infinite loop that runs when a user visits your page. Code that is placed in the draw will run sequentially.
 
@@ -62,8 +58,10 @@ Variables can be declared throughout your program.
 Declaring a variable means saying:
 
 var num = 100;
+
 When declaring a variable location of where the variable is declared is important. If a variable is declared with in a function, that variables scope is only available in that function. Meaning you can only use that variable in that function. For example, this code wont work:
 
+```
 function setup() {
   var test = 100;
 
@@ -76,6 +74,8 @@ function draw() {
     console.log(test);
 
 }
+```
+
 This code will not work for 2 reasons:
 
 The variable num is only available inside the draw function, so setup has no idea when you want to print num what variable num you are talking about.
@@ -99,28 +99,29 @@ function draw() {
 
 In this example, num will be printed once in the setup and infinitely in the draw loop.
 
-Printing/Debugging
+### Printing/Debugging
 
 To find out what your variables are doing throughout your code use:
 
 console.log(VARIABLE);
 Remember that if you run console.log in the draw loop, it will keep printing your variable infinitely.
 
-Functions
+## Functions
 
-createCanvas
+#### createCanvas
 
 createCanvas(w,h,[renderer])
+
 createCanvas function allows to set a size for your canvas element. It takes in 2 or 3 parameters. You can enter just a width and hieght or width, height, and render.
 
 p5js uses 2 rendering types: P2D vs WEBGL. P2D is generally used for 2d animation. WEBGL is used for 3D animation.
 
+#### background()
+
+Background function allows you to add a color to your canvas. The background can be set in the setup and the draw. In the setup, the background color will set once. If placed in the draw loop, the background will reset your canvas every draw cycle.
 
 
-background
-
-background function allows you to add a color to your canvas. The background can be set in the setup and the draw. In the setup, the background color will set once. If placed in the draw loop, the background will reset your canvas every draw cycle.
-
+```
 // Grayscale integer value
 background(51);
 
@@ -151,7 +152,7 @@ background('rgba(100%,0%,100%,0.5)');
 
 // p5 Color object
 background(color(0, 0, 255));
-
+```
 
 2D Primitives
 
@@ -171,14 +172,14 @@ triangle()
 
 
 
-Color
+#### Color
 
 You can set color as a variable.
 
 var c = color(255, 204, 0);
 
 
-mouseX and mouseY
+#### mouseX and mouseY
 
 mouseX and mouseY are built in variables to p5js that allow you to know the current position of the mouse.
 
@@ -188,20 +189,20 @@ width and height
 
 width and height are built in variables that give you access to your canvas width and height
 
-random
+#### random
 
 Choose random number from max and min, or from an array of numbers.
 
   var r = random(50);
 
 
-map
+#### map
 
 Lets you constrain the limits of a variable
 
 map(value,start1,stop1,start2,stop2)
 
-
+```
 function setup() {
       noStroke();
     }
@@ -213,16 +214,12 @@ function setup() {
       var x2 = map(mouseX, 0, width, 0, 100);
       ellipse(x2, 75, 25, 25);
     }
+```
 
 
-ASSIGNMENT - CLASS ASSIGNMENT (5 POINTS)
 
-Create a character or piece of art using shapes. (3 points)
-Use 5 variables to represent position, color (2 points)
-CIM640 - Think about ways you can interact with your piece. When you setup your variables think about what can interact with your character. Think outside the box, go beyond the screen. Talk about sensors, data, or things that will affect your piece.  2 points. Sections 1,2 1.5 points each
+# Resources
 
-Resources
 
-https://github.com/lmccart/p5.js-wp-embedder
 
 https://vimeo.com/channels/learningp5js/
