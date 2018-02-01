@@ -2,9 +2,13 @@
 
 mouseX and mouseY are built in variables to p5js that allow you to know the current position of the mouse.
 
+```
 line(mouseX, 0, mouseX, 100);
+
 line(0, mouseY, 100, mouseY);
-width and height
+```
+
+# width and height
 
 width and height are built in variables that give you access to your canvas width and height
 
@@ -94,4 +98,65 @@ function keyPressed(){
     }
 
 }
+```
+
+
+# [Button](https://p5js.org/reference/#/p5/createButton)
+
+```
+var button;
+var val = 0;
+
+function setup() {
+  createCanvas(100, 100);
+  background(val);
+  button = createButton('click me');
+  button.position(19, 19);
+  button.mousePressed(changeBG);
+}
+
+function changeBG() {
+  val = random(255);
+}
+```
+
+# [select](https://p5js.org/reference/#/p5/createSelect)
+
+```
+var sel;
+var backgroundColors = "white";
+
+function setup() {
+  sel = createSelect();
+  sel.position(10, 10);
+  sel.option('white');
+  sel.option('black');
+  sel.option('blue');
+  sel.option('red');
+  sel.option('green');
+  sel.changed(mySelectEvent);
+}
+
+function draw(){
+  background(backgroundColors);
+
+}
+
+function mySelectEvent() {
+  backgroundColors = sel.value();
+}
+
+```
+# [text input](https://p5js.org/reference/#/p5/createInput)
+
+```
+function setup() {
+  var inp = createInput('');
+  inp.input(myInputEvent);
+}
+
+function myInputEvent() {
+  console.log('you are typing: ', this.value());
+}
+
 ```
