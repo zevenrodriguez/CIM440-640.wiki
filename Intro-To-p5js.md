@@ -51,7 +51,7 @@ function draw() {
 }
 
 
-Using variables and scope
+### Using variables and scope
 
 Variables can be declared throughout your program.
 
@@ -178,6 +178,23 @@ You can set color as a variable.
 
 var c = color(255, 204, 0);
 
+# Arrays
+
+An array is a type of variable that can be used to group values. Arrays in javascript can include different types of values. Array values can include numbers, letters, words, boolean(true/false) etc.
+
+```
+
+var numbers = [1,2,3];
+
+var letters = ["a","b","c"];
+
+// To access array values you need to use indices start from 0
+
+console.log(letters[0]); // Will print out "a"
+
+
+```
+
 
 #### mouseX and mouseY
 
@@ -219,7 +236,5 @@ function setup() {
 
 
 # Resources
-
-
 
 https://vimeo.com/channels/learningp5js/
