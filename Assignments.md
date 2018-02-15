@@ -30,4 +30,4 @@ Using your character or piece of art add 2 methods of interaction, Use any of th
 
 ## 4. Homework
 
-Add another row to the guessing game and replace all of the images
+* Add another row to the guessing game and replace all of the images. You should end up with a total of 6 images
