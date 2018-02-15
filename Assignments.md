@@ -27,3 +27,7 @@ CIM640 - Think about ways you can interact with your piece. When you setup your 
 ## 3. Homework
 
 Using your character or piece of art add 2 methods of interaction, Use any of the interactive methods we used in class.
+
+## 4. Homework
+
+Add another row to the guessing game and replace all of the images
