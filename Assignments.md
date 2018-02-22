@@ -31,3 +31,19 @@ Using your character or piece of art add 2 methods of interaction, Use any of th
 ## 4. Homework
 
 * Add another row to the guessing game and replace all of the images. You should end up with a total of 6 images
+
+## Midterm
+
+Make a creative sketch. Make a interactive sketch with 5 points of interaction. For example, you can make an interactive world or application.
+
+#### Requirements
+
+* Create a readme with a brief title and explanation
+* In your sketch, include a title and instruction (3 Points)
+* background image (2 Points)
+* 5 points of Interaction (15 Points - 3 Points each)
+ * buttons
+ * mouseX mouseY
+ * mousePressed
+ * keyPressed
+ * hitzones
