@@ -47,3 +47,27 @@ Make a creative sketch. Make a interactive sketch with 5 points of interaction. 
  * mousePressed
  * keyPressed
  * hitzones
+
+ ## 5. Homework
+
+ #### Due April 5th.
+
+Go to the p5js libraries reference. https://p5js.org/libraries/ . Look through the list of libraries and choose one that you would like to explore. Make a creative sketch using your library. Below are a list of video tutorials on some p5js libraries.
+
+ Watch the working with [libraries video](https://www.youtube.com/watch?v=Pn1g1wjxl_0)
+[Sound tutorial](https://www.youtube.com/watch?v=Pn1g1wjxl_0&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+[HTML CSS DOM tutorial](https://www.youtube.com/watch?v=URSH0QpxKo8&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+[Capturing Video](https://www.youtube.com/watch?v=bkGf4fEHKak&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+[Rita.js](https://www.youtube.com/watch?v=Pn1g1wjxl_0&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+
+### Final project ideas
+
+Create a final folder and include an ideas.md file in it. Document 3 potential ideas for your final. Use text, images, and diagrams to explain your project. If you have an idea or concept, document 3 different experiences. Find 3 examples of similar projects or projects that influence your project.
+
+When you come up with ideas, answer these questions:
+
+* Why are you making this project? What is your motivation?
+* What are your inputs?
+* What are your outputs?
+* Who is the target audience for your project?
+* Where will your project be displayed?
