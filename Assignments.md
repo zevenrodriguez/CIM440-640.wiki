@@ -55,9 +55,13 @@ Make a creative sketch. Make a interactive sketch with 5 points of interaction. 
 Go to the p5js libraries reference. https://p5js.org/libraries/ . Look through the list of libraries and choose one that you would like to explore. Make a creative sketch using your library. Below are a list of video tutorials on some p5js libraries.
 
  Watch the working with [libraries video](https://www.youtube.com/watch?v=Pn1g1wjxl_0)
+
 [Sound tutorial](https://www.youtube.com/watch?v=Pn1g1wjxl_0&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+
 [HTML CSS DOM tutorial](https://www.youtube.com/watch?v=URSH0QpxKo8&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+
 [Capturing Video](https://www.youtube.com/watch?v=bkGf4fEHKak&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+
 [Rita.js](https://www.youtube.com/watch?v=Pn1g1wjxl_0&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
 
 ### Final project ideas
