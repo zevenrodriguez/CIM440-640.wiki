@@ -108,3 +108,17 @@ function changeColors(tempR,tempG,tempB){
 }
 
 ```
+
+# Objects
+
+An object is a combination of variables and functions that compose body. This body can be used multiple times and can be programed to have different characteristics and but share the same functionality.
+
+```
+var person = {
+    firstName:"John",
+    lastName:"Doe",
+    age:50,
+    eyeColor:"blue"
+};
+
+```
