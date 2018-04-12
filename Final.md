@@ -1,10 +1,10 @@
-# Make a interactive sketch.
+# Make an interactive sketch.
 
 ## Due Wednesday May 9th
 
 #### Requirements
 
-* Create a readme (include the following):
+* Create a readme.md (include the following):
   * Title
   * Explanation:
     * Why are you making this project? What is your motivation?
