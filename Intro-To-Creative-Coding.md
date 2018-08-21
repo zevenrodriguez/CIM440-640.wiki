@@ -29,8 +29,6 @@ p5js is a javascript library based off Java/Processing. It was developed by Laur
 
 ### INSPIRATION
 
-[P5.js Gallery](https://p5js.org/gallery/h)
-
 [Zeven Rodriguez](http://www.howlinwolves.com)
 
 [Rune Madsen](https://runemadsen.com/)
